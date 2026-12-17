@@ -1,8 +1,7 @@
 # Cynbit AI Assistant
 
 An AI-powered website assistant built using React, Node.js and Express, integrated with Google's Gemini AI.
-
-The assistant helps website visitors explore information about Cynbit through a simple, interactive chat interface.
+site visitors explore information about Cynbit through a simple, interactive chat interface.
 
 ## Live Demo
 
